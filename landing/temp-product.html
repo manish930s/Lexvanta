@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data:; connect-src 'self' https://wvcmgmjxotexevgubutv.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'"/>
+  <meta name="referrer" content="strict-origin-when-cross-origin"/>
+  <title>Lexvanta - Product (Temp)</title>
+  <link rel="stylesheet" href="temp-product.css"/>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <p class="kicker">Temp Product</p>
+        <h1>Lexvanta Workspace</h1>
+      </div>
+      <button id="signoutButton" class="signout" type="button">Sign Out</button>
+    </header>
+
+    <section class="card">
+      <p id="sessionStatus" class="status">Checking your session...</p>
+
+      <div class="row">
+        <span class="label">Email</span>
+        <strong id="userEmail">-</strong>
+      </div>
+
+      <div class="row">
+        <span class="label">User ID</span>
+        <code id="userId">-</code>
+      </div>
+
+      <div class="actions">
+        <a class="link" href="index.html">Back to landing</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="auth-config.js"></script>
+  <script src="auth-supabase.js"></script>
+  <script src="temp-product.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Analysis workflow</title>
+  <desc id="desc">Lexvanta analysis screen mockup</desc>
+  <rect x="70" y="70" width="1460" height="760" rx="36" fill="#ffffff" stroke="#fecdd3" stroke-width="3"/>
+  <rect x="120" y="125" width="360" height="650" rx="22" fill="#18181b"/>
+  <text x="156" y="175" fill="#fda4af" font-size="30" font-family="Arial, Helvetica, sans-serif" font-weight="700">Issue Tree</text>
+  <rect x="156" y="220" width="288" height="58" rx="12" fill="#27272a"/>
+  <rect x="186" y="298" width="258" height="58" rx="12" fill="#27272a"/>
+  <rect x="216" y="376" width="228" height="58" rx="12" fill="#27272a"/>
+  <rect x="186" y="454" width="258" height="58" rx="12" fill="#3f3f46"/>
+  <rect x="156" y="532" width="288" height="58" rx="12" fill="#27272a"/>
+  <rect x="560" y="125" width="910" height="380" rx="24" fill="#fafafa" stroke="#e4e4e7" stroke-width="2"/>
+  <text x="610" y="180" fill="#111827" font-size="34" font-family="Arial, Helvetica, sans-serif" font-weight="800">Extracted Legal Issues</text>
+  <rect x="610" y="220" width="390" height="110" rx="18" fill="#fdf2f8"/>
+  <rect x="1030" y="220" width="390" height="110" rx="18" fill="#fee2e2"/>
+  <rect x="610" y="348" width="390" height="110" rx="18" fill="#e0f2fe"/>
+  <rect x="1030" y="348" width="390" height="110" rx="18" fill="#dcfce7"/>
+  <rect x="560" y="535" width="910" height="240" rx="24" fill="#111827"/>
+  <text x="610" y="592" fill="#ffffff" font-size="30" font-family="Arial, Helvetica, sans-serif" font-weight="700">Draft-ready insight summary</text>
+  <rect x="610" y="622" width="810" height="24" rx="12" fill="#27272a"/>
+  <rect x="610" y="662" width="760" height="24" rx="12" fill="#27272a"/>
+  <rect x="610" y="702" width="520" height="24" rx="12" fill="#27272a"/>
+</svg>

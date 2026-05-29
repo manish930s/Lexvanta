@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; media-src 'self' https://backend.chatbase.co; connect-src 'self' https://wvcmgmjxotexevgubutv.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'"/>
+  <meta name="referrer" content="strict-origin-when-cross-origin"/>
+  <title>Lexvanta - Sign In</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="auth.css"/>
+</head>
+<body class="auth-page signin-page">
+  <div class="auth-shell">
+    <section class="auth-left">
+      <a class="brand-link" href="index.html" aria-label="Lexvanta home">
+        <img class="brand-logo" src="assets/lexsim-logo.png" alt="Lexvanta"/>
+      </a>
+
+      <div class="auth-main">
+        <h1 class="auth-title">Welcome back to<br/>Lexvanta</h1>
+        <p class="auth-subtitle">Sign in and continue your legal workflow</p>
+
+        <form class="auth-form" action="#" method="post">
+          <div class="field-block">
+            <label class="field-label" for="signinEmail">Email</label>
+            <div class="input-wrap">
+              <input id="signinEmail" class="text-input" type="email" autocomplete="email" placeholder="name@firm.com" required/>
+            </div>
+          </div>
+
+          <div class="field-block">
+            <label class="field-label" for="signinPassword">Password</label>
+            <div class="input-wrap has-icon">
+              <input id="signinPassword" class="text-input" type="password" autocomplete="current-password" placeholder="Enter your password" required/>
+              <button class="icon-eye" type="button" aria-label="Show password" data-toggle="signinPassword">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/>
+                  <circle cx="12" cy="12" r="2.4"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <button id="signinSubmit" class="btn btn-primary" type="submit">Sign in</button>
+        </form>
+        <p id="signinStatus" class="auth-status" role="status" aria-live="polite"></p>
+
+        <div class="divider">OR</div>
+
+        <button class="btn btn-secondary" type="button">
+          <span class="google-badge" aria-hidden="true">G</span>
+          Continue with Google
+        </button>
+
+        <p class="switch-row">New to Lexvanta? <a href="signup.html">Create account</a></p>
+      </div>
+
+      <footer class="auth-bottom">
+        <span>(c) 2024 Lexvanta</span>
+        <nav class="auth-bottom-nav" aria-label="Legal links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Support</a>
+        </nav>
+      </footer>
+    </section>
+
+    <aside class="auth-right" aria-hidden="true">
+      <div class="visual-stack">
+        <div class="visual-video-shell">
+          <video class="auth-visual-video" autoplay muted loop playsinline preload="metadata" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 800'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f9d7e7'/%3E%3Cstop offset='1' stop-color='%23f3f4f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1280' height='800' fill='url(%23g)'/%3E%3C/svg%3E" aria-label="Lexvanta product preview video">
+            <source src="https://backend.chatbase.co/storage/v1/object/public/chatbase/landing/hero/hero.webm" type="video/webm"/>
+          </video>
+        </div>
+        <div class="visual-caption">
+          <h3>Analyze judgments. Find precedents.</h3>
+          <p>Build your case faster with Lexvanta.</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="auth-config.js"></script>
+  <script src="auth-supabase.js"></script>
+  <script src="signin.js"></script>
+</body>
+</html>

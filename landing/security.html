@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://wvcmgmjxotexevgubutv.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'"/>
+  <meta name="referrer" content="strict-origin-when-cross-origin"/>
+  <title>Security &amp; Privacy | Lexvanta</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#FF4E98",
+            "surface-container": "#e6e8ea",
+            "background": "#f5f6f7",
+            "on-background": "#2c2f30",
+            "surface": "#ffffff",
+            "on-surface": "#2c2f30",
+            "outline": "#757778",
+            "secondary": "#ff9654",
+          },
+          fontFamily: {
+            "headline": ["Inter"],
+            "body": ["Inter"],
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    .gradient-text {
+      background: linear-gradient(135deg, #FF4E98 0%, #ff9654 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      line-height: 0;
+    }
+    .brand-logo-svg {
+      width: 216px;
+      height: auto;
+      display: block;
+    }
+    .brand-logo--footer {
+      background: transparent;
+      border-radius: 0;
+      padding: 0;
+    }
+    .brand-logo--footer .brand-logo-svg {
+      width: 260px;
+    }
+    .primary-gradient {
+      background: linear-gradient(135deg, #FF4E98 0%, #ff9654 100%);
+    }
+    section {
+      padding-top: 100px;
+      padding-bottom: 100px;
+    }
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] .chevron-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-white text-on-surface font-body antialiased">
+  <header class="sticky top-0 w-full z-50 bg-white border-b border-zinc-100 shadow-sm">
+    <div class="px-6 py-4 mx-auto max-w-7xl">
+      <div class="grid grid-cols-3 items-center w-full">
+        <div class="flex justify-start">
+          <a class="brand-logo text-zinc-900" href="index.html" aria-label="Lexvanta home">
+            <img class="brand-logo-svg" src="assets/lexsim-logo.png" alt="Lexvanta"/>
+          </a>
+        </div>
+        <nav class="hidden md:flex items-center justify-center gap-8">
+          <a class="text-sm font-medium text-zinc-600 hover:text-black transition-colors" href="index.html">Product</a>
+          <a class="text-sm font-medium text-zinc-600 hover:text-black transition-colors" href="index.html">Features</a>
+          <a class="text-sm font-medium text-zinc-600 hover:text-black transition-colors" href="index.html">Pricing</a>
+          <a class="text-sm font-medium text-zinc-600 hover:text-black transition-colors" href="security.html">Security</a>
+        </nav>
+        <div class="flex items-center justify-end gap-6" id="headerAuthActions">
+          <a id="headerSignin" class="text-sm font-semibold text-zinc-900 hover:text-primary transition-colors" href="/signin" data-auth-link="signin">Sign In</a>
+          <a id="headerSignup" class="bg-black text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-zinc-800 transition-all shadow-sm shadow-black/10" href="/signup" data-auth-link="signup">Try for Free</a>
+          <button id="headerSignout" class="hidden bg-zinc-900 text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-zinc-800 transition-all shadow-sm shadow-black/10" type="button">Sign Out</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="px-6 overflow-hidden py-24 md:py-32">
+      <div class="mx-auto max-w-4xl text-center">
+        <div>
+          <span class="text-[10px] uppercase font-bold tracking-[0.2em] bg-red-50 text-red-500 px-2 py-1 rounded mb-8 inline-block">Trust Infrastructure</span>
+          <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8 leading-[1.05]">
+            Security built for legal-grade <span class="gradient-text">confidentiality</span>
+          </h1>
+          <p class="text-lg md:text-xl text-zinc-600 mb-12 max-w-2xl mx-auto leading-relaxed">
+            Protecting your firm's intellectual property with the same rigor you apply to your clients' cases. Our infrastructure is designed for total data isolation.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a class="bg-black text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-zinc-800 transition-all shadow-lg shadow-black/5" href="/signup" data-auth-link="signup">Start free</a>
+            <a class="text-zinc-600 hover:text-black font-semibold transition-colors px-6 py-4 flex items-center gap-2" href="#faq">
+              View Compliance
+              <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 bg-white border-t border-zinc-100">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div class="bg-zinc-50 rounded-3xl p-8 aspect-square flex items-center justify-center relative overflow-hidden">
+            <div class="relative z-10 w-full max-w-xs space-y-4">
+              <div class="bg-white p-4 rounded-xl border border-zinc-100 shadow-sm flex items-center gap-4">
+                <div class="w-8 h-8 rounded bg-primary/10 flex items-center justify-center text-primary">
+                  <span class="material-symbols-outlined text-sm">database</span>
+                </div>
+                <div class="flex-1 h-2 bg-zinc-100 rounded-full"></div>
+                <span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
+              </div>
+              <div class="bg-white p-4 rounded-xl border border-zinc-100 shadow-sm flex items-center gap-4 opacity-40">
+                <div class="w-8 h-8 rounded bg-zinc-100 flex items-center justify-center text-zinc-400">
+                  <span class="material-symbols-outlined text-sm">database</span>
+                </div>
+                <div class="flex-1 h-2 bg-zinc-50 rounded-full"></div>
+              </div>
+            </div>
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-zinc-200/50 via-transparent to-transparent opacity-50"></div>
+          </div>
+          <div>
+            <span class="text-[10px] uppercase font-bold tracking-[0.2em] bg-indigo-50 text-indigo-600 px-2 py-1 rounded mb-4 inline-block">Data Ownership</span>
+            <h2 class="text-4xl font-extrabold tracking-tight mb-6">Your data stays yours</h2>
+            <p class="text-lg text-zinc-600 leading-relaxed mb-8">
+              Lexvanta never uses your private case data or research to train models. Your workspace is isolated within a private cloud instance, ensuring zero-retention and total data ownership.
+            </p>
+            <div class="space-y-4">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                <span class="text-zinc-900 font-semibold">Zero-retention training policy</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                <span class="text-zinc-900 font-semibold">Isolated firm-level databases</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 bg-white border-t border-zinc-100">
+      <div class="mx-auto max-w-7xl">
+        <div class="text-center mb-16">
+          <span class="text-[10px] uppercase font-bold tracking-[0.2em] bg-red-50 text-red-500 px-2 py-1 rounded mb-4 inline-block">Infrastructure</span>
+          <h2 class="text-4xl font-extrabold tracking-tight mb-4">Enterprise-Grade Protection</h2>
+          <p class="text-zinc-500">Multiple layers of security for every document you analyze.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white p-8 rounded-2xl border border-zinc-200 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-10 h-10 bg-zinc-50 rounded-lg flex items-center justify-center mb-6 text-primary">
+              <span class="material-symbols-outlined text-xl">enhanced_encryption</span>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Encryption</h3>
+            <p class="text-zinc-500 text-xs leading-relaxed">
+              Data is encrypted in transit using TLS 1.3 and at rest using AES-256 protocols.
+            </p>
+          </div>
+          <div class="bg-white p-8 rounded-2xl border border-zinc-200 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-10 h-10 bg-zinc-50 rounded-lg flex items-center justify-center mb-6 text-primary">
+              <span class="material-symbols-outlined text-xl">grid_view</span>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Data Isolation</h3>
+            <p class="text-zinc-500 text-xs leading-relaxed">
+              Logically separated databases ensure no cross-user access or data leakage between firms.
+            </p>
+          </div>
+          <div class="bg-white p-8 rounded-2xl border border-zinc-200 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-10 h-10 bg-zinc-50 rounded-lg flex items-center justify-center mb-6 text-primary">
+              <span class="material-symbols-outlined text-xl">cloud_done</span>
+            </div>
+            <h3 class="text-lg font-bold mb-3">Secure Storage</h3>
+            <p class="text-zinc-500 text-xs leading-relaxed">
+              Documents are stored in secure cloud environments with strict IAM identity controls.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 bg-zinc-50 border-t border-zinc-100" id="faq">
+      <div class="mx-auto max-w-3xl">
+        <div class="text-center mb-12">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-zinc-200 shadow-sm mb-4">
+            <div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-zinc-600">FAQ</span>
+          </div>
+          <h2 class="text-4xl font-extrabold tracking-tight mb-4">Frequently Asked Questions</h2>
+        </div>
+        <div class="space-y-4">
+          <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+              <span class="text-base font-bold text-zinc-900">How does Lexvanta ensure my data stays private?</span>
+              <span class="material-symbols-outlined text-zinc-400 transition-transform duration-300 chevron-icon">expand_more</span>
+            </summary>
+            <div class="px-6 pb-6 pt-0">
+              <p class="text-sm text-zinc-600 leading-relaxed">
+                Your data is isolated at the database level and encrypted both in transit and at rest. We never use your private case documents or search history to train our models.
+              </p>
+            </div>
+          </details>
+
+          <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+              <span class="text-base font-bold text-zinc-900">Is the research grounded in real Indian case law?</span>
+              <span class="material-symbols-outlined text-zinc-400 transition-transform duration-300 chevron-icon">expand_more</span>
+            </summary>
+            <div class="px-6 pb-6 pt-0">
+              <p class="text-sm text-zinc-600 leading-relaxed">
+                Yes. Every insight, summary, and precedent provided by Lexvanta is backed by real, verified citations from Indian court judgments. We do not generate hallucinated legal references.
+              </p>
+            </div>
+          </details>
+
+          <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+              <span class="text-base font-bold text-zinc-900">Does Lexvanta comply with Indian data protection laws?</span>
+              <span class="material-symbols-outlined text-zinc-400 transition-transform duration-300 chevron-icon">expand_more</span>
+            </summary>
+            <div class="px-6 pb-6 pt-0">
+              <p class="text-sm text-zinc-600 leading-relaxed">
+                Our architecture is designed with the Digital Personal Data Protection Act and specific Indian confidentiality requirements in mind to ensure your firm remains compliant.
+              </p>
+            </div>
+          </details>
+
+          <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+              <span class="text-base font-bold text-zinc-900">Can I upload multiple judgments for a single case?</span>
+              <span class="material-symbols-outlined text-zinc-400 transition-transform duration-300 chevron-icon">expand_more</span>
+            </summary>
+            <div class="px-6 pb-6 pt-0">
+              <p class="text-sm text-zinc-600 leading-relaxed">
+                Yes, you can upload multiple PDFs or judgments. Lexvanta will analyze them collectively to help you identify patterns, conflicting reasonings, or supporting precedents across the set.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6">
+      <div class="mx-auto max-w-7xl">
+        <div class="primary-gradient rounded-[2.5rem] p-12 md:p-20 text-center text-white relative overflow-hidden shadow-2xl">
+          <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 30px 30px;"></div>
+          <div class="relative z-10">
+            <h2 class="text-4xl md:text-5xl font-black mb-6 leading-tight">Start analyzing securely in minutes</h2>
+            <p class="text-white/80 mb-10 text-lg max-w-xl mx-auto">Built for modern legal workflows. Fast, private, reliable.</p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+              <a class="bg-black text-white px-10 py-4 rounded-xl font-black text-lg hover:scale-105 transition-transform shadow-2xl" href="/signup" data-auth-link="signup">Try for Free</a>
+              <a class="bg-transparent border-2 border-white text-white px-10 py-4 rounded-xl font-black text-lg hover:bg-white/10 transition-colors" href="mailto:sales@lexvanta.com">Contact Sales</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-black text-white pt-24 pb-12 border-t border-zinc-900 px-6">
+    <div class="mx-auto max-w-7xl">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-12 mb-20">
+        <div class="col-span-2">
+          <a class="brand-logo brand-logo--footer mb-6" href="index.html" aria-label="Lexvanta home">
+            <img class="brand-logo-svg" src="assets/lexsim-logo-footer.png" alt="Lexvanta"/>
+          </a>
+          <p class="text-zinc-500 text-xs max-w-xs mb-8">Lexvanta - The fastest way to understand and research Indian case law.</p>
+        </div>
+        <div>
+          <h5 class="font-bold mb-6 text-white uppercase tracking-widest text-[9px]">Product</h5>
+          <ul class="space-y-3 text-[10px] text-zinc-500 font-medium">
+            <li><a class="hover:text-white transition-colors" href="index.html">Features</a></li>
+            <li><a class="hover:text-white transition-colors" href="index.html">Pricing</a></li>
+            <li><a class="hover:text-white transition-colors" href="security.html">Security</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-bold mb-6 text-white uppercase tracking-widest text-[9px]">Company</h5>
+          <ul class="space-y-3 text-[10px] text-zinc-500 font-medium">
+            <li><a class="hover:text-white transition-colors" href="#">About</a></li>
+            <li><a class="hover:text-white transition-colors" href="#">Privacy policy</a></li>
+            <li><a class="hover:text-white transition-colors" href="#">Trust center</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-zinc-900 flex flex-col md:flex-row justify-between items-center gap-6">
+        <p class="text-zinc-600 text-[9px]">© 2024 Lexvanta. Legal Research for the modern age.</p>
+        <div class="flex gap-6 text-[9px] text-zinc-600">
+          <a class="hover:text-white transition-colors" href="#">Privacy</a>
+          <a class="hover:text-white transition-colors" href="#">Terms</a>
+          <a class="hover:text-white transition-colors" href="#">Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="auth-config.js"></script>
+  <script src="auth-supabase.js"></script>
+  <script src="index-auth.js"></script>
+</body>
+</html>
